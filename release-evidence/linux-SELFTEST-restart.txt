@@ -1,0 +1,20 @@
+PatronHubDevs DBF Editor 1.0.0 persistence check
+executable: /tmp/phd-dbf-release-check-irAfOw/app/python
+frozen/compiled: True
+python: 3.12.3 on Linux-6.18.44-fc-v1362-x86_64-with-glibc2.39
+result: PASSED (14 passed, 0 failed)
+
+PASS  table from previous launch exists
+PASS  open table in new process
+PASS  record 2 NAME persisted across restart
+PASS  record 2 AMT persisted across restart
+PASS  record 2 DT persisted across restart
+PASS  record 2 OK persisted across restart
+PASS  record 3 NOTE persisted across restart
+PASS  record 3 QTY persisted across restart
+PASS  record 1 NAME persisted across restart
+PASS  record 1 AMT persisted across restart
+PASS  deleted flag persisted across restart
+PASS  record count persisted across restart
+PASS  multi: three documents reopen after restart
+PASS  multi: all saved changes persisted across restart

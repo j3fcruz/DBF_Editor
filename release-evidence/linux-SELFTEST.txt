@@ -1,0 +1,72 @@
+PatronHubDevs DBF Editor 1.0.0 self-test
+executable: /tmp/phd-dbf-release-check-irAfOw/app/python
+frozen/compiled: True
+python: 3.12.3 on Linux-6.18.44-fc-v1362-x86_64-with-glibc2.39
+result: PASSED (65 passed, 0 failed)
+
+PASS  Qt platform plugin loaded
+INFO  Qt platform: offscreen
+PASS  icon files bundled
+PASS  SVG icon plugin renders toolbar icons
+PASS  application icon renders
+PASS  main window created
+PASS  open DBF
+PASS  records displayed
+PASS  edit character via GUI
+PASS  edit numeric via GUI
+PASS  edit date via GUI
+PASS  edit logical via GUI
+PASS  undo/redo shortcuts are Ctrl+Z / Ctrl+Y
+PASS  undo restores previous value
+PASS  redo re-applies the change
+PASS  invalid numeric rejected
+PASS  over-width text rejected
+PASS  rejection message shown
+PASS  edit memo
+PASS  edit after sort hits the right record
+PASS  document marked modified (tab shows *)
+PASS  nothing written before Save
+PASS  Save succeeds
+PASS  reopen after close
+PASS  record count after add + duplicate
+PASS  character edit persisted (cp1252 Ñ)
+PASS  numeric edit persisted
+PASS  date edit persisted
+PASS  logical edit persisted
+PASS  memo edit persisted
+PASS  rejected edits left record unchanged
+PASS  duplicate copied record incl. memo
+PASS  delete marked record deleted
+PASS  unrelated record unchanged
+PASS  unencodable text rejected (code page)
+PASS  CSV import
+PASS  CSV import values
+PASS  CSV export
+PASS  Excel export
+PASS  Excel import
+PASS  backup created
+PASS  backup verified
+PASS  restore brings back previous data
+PASS  malformed file refused with message
+PASS  multi: three files opened
+PASS  multi: three separate tabs
+PASS  multi: independent engines and models
+PASS  multi: schemas correct
+PASS  multi: record counts correct
+PASS  multi: independent code pages
+PASS  multi: duplicate open activates existing tab
+PASS  multi: edit customers.dbf
+PASS  multi: edit products.dbf
+PASS  multi: edit inventory.dbf
+PASS  multi: add record to customers
+PASS  multi: delete record in products
+PASS  multi: workspace search finds matches in two documents
+PASS  multi: navigating to a result activates the right tab and record
+PASS  multi: edits stay with their document after switching tabs
+PASS  multi: all three documents modified, nothing on disk yet
+PASS  multi: Save All
+PASS  multi: close all
+PASS  multi: file handles released
+PASS  multi: drag and drop opens files
+PASS  multi: file dialog builds with DBF filter
+PASS  multi: saved changes correct, unrelated records unchanged

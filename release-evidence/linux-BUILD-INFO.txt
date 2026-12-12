@@ -1,0 +1,17 @@
+Product:          PatronHubDevs DBF Editor
+Version:          1.0.0
+Publisher:        PatronHubDevs IT Services
+Build date:       2026-12-08 15:34:18 +0800
+Build host OS:    Linux 6.18.44-fc-v1362 x86_64
+Python:           3.12.3
+Nuitka:           4.4.1
+C compiler:       gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+PySide6:          6.12.1
+dbf:              0.99.11
+Target:           Linux x86_64  (configuration check; NOT the Windows release)
+Build mode:       standalone (folder)
+Compiled self-test (outside project, env -i): result: PASSED (65 passed, 0 failed)
+Restart persistence check (2nd launch):       result: PASSED (14 passed, 0 failed)
+Code signature:   not applicable (Linux ELF, unsigned)
+Distribution size: 138M
+Build status:     SUCCESS

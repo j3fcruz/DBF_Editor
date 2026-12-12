@@ -1,0 +1,26 @@
+Nuitka-Options: Used command line options:
+Nuitka-Options:   main.py --mode=standalone --enable-plugin=pyside6 --include-data-dir=assets=assets --nofollow-import-to=tests,pytest,_pytest,pytestqt,tools,PIL --output-dir=/home/claude/upload_src/build/nuitka-linux --output-filename=PatronHubDevs-DBF-Editor --output-folder-name=PatronHubDevs-DBF-Editor --deployment --jobs=2 --report=/home/claude/upload_src/build/nuitka-linux/nuitka-report.xml
+Nuitka: Starting Python compilation with:
+Nuitka:   Version '4.4.1' on Python 3.12 (flavor 'Debian Python') commercial grade 'not installed'.
+Nuitka-Plugins:pyside6: Including Qt plugins 'egldeviceintegrations,iconengines,imageformats,platforms,platformthemes,printsupport,tls,wayland-decoration-client,wayland-graphics-integration-client,wayland-shell-integration,xcbglintegrations' below 'PySide6/qt-plugins'.
+Nuitka: Completed Python level compilation and optimization.
+Nuitka: Generating source code for C backend compiler.
+Nuitka: Running data composer tool for optimal constant value handling.
+Nuitka: Running C compilation via Scons.
+Nuitka-Options: Included 23 data files due to specified data dir 'assets' on command line.
+Nuitka: Keeping build directory '/home/claude/upload_src/build/nuitka-linux/PatronHubDevs-DBF-Editor.build'.
+Nuitka: Successfully created '/home/claude/upload_src/build/nuitka-linux/PatronHubDevs-DBF-Editor.dist/PatronHubDevs-DBF-Editor'.
+Nuitka-Reports: Compilation report written to file '/home/claude/upload_src/build/nuitka-linux/nuitka-report.xml'.
+PatronHubDevs DBF Editor 1.0.0 self-test
+executable: /tmp/phd-dbf-release-check-3ziUrw/app/python
+frozen/compiled: True
+python: 3.12.3 on Linux-6.18.44-fc-v1362-x86_64-with-glibc2.39
+result: PASSED (62 passed, 0 failed)
+
+result: PASSED (14 passed, 0 failed)
+BUILD SUCCEEDED: /home/claude/upload_src/dist/linux/PatronHubDevs-DBF-Editor/PatronHubDevs-DBF-Editor (version 1.0.0)
+
+real	3m41.369s
+user	6m1.658s
+sys	0m15.088s
+script exit 0
