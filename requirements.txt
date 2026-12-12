@@ -1,0 +1,8 @@
+# Runtime dependencies - exact versions the test suite and self-test were run with.
+# Install: python -m pip install -r requirements.txt
+PySide6==6.12.1
+dbf==0.99.11
+openpyxl==3.1.5
+# openpyxl uses defusedxml automatically when installed: protects .xlsx import
+# against XML entity-expansion attacks.
+defusedxml==0.7.1

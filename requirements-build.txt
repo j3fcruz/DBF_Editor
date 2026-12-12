@@ -1,0 +1,5 @@
+# Release build (Nuitka). A C compiler is also required - see BUILD.md.
+-r requirements.txt
+nuitka==4.4.1
+ordered-set==4.1.0
+zstandard==0.26.0

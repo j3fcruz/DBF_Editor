@@ -1,0 +1,7 @@
+# Development / test dependencies (not shipped)
+-r requirements.txt
+pytest==9.2.0
+pytest-qt==4.5.0
+# tools/make_icons.py and tests/test_icons.py only
+pillow==13.0.0
+psutil==7.2.2
